@@ -18,7 +18,7 @@ The system will also identify skill gaps and suggest relevant learning resources
 
 - Frontend: React.js
 - Backend: Python (FastAPI)
-- Database: PostgreSQL
+- Database: Postgre
 - Machine Learning: Scikit-learn
 
 ## Sustainable Development Goals
